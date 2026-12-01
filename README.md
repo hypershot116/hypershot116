@@ -4,15 +4,15 @@ I'm Faiyaz, an AI Engineer & Full-Stack Developer with a B.Sc. in Computer Scien
 - Profound interest in applied LLMs, RAG systems, computer vision, and reliable production software
 
 ## 📚 Projects
-| Repository                                                                      | Link                                                               | Description                                                                 | Awards |
-| ------------------------------------------------------------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------- | ------ |
-| [FinSight 2.0](https://github.com/hypershot116/FinSight-2.0)                    | [Website](https://fin-sight-2-0-two.vercel.app/)                   | Agentic Hybrid RAG & Personal Wealth Platform                               | /      |
-| [eTrak](https://github.com/hypershot116/eTrak)                                  | [Website](https://etrak.pages.dev/)                                | Offline-First Expense Tracker PWA & Android App                             | /      |
-| [AI Skin Disease Advisor](https://github.com/hypershot116/skin-disease-advisor) | [Repository](https://github.com/hypershot116/skin-disease-advisor) | Real-Time Skin Disease Classifier & LLM Advisor (EfficientNet-B0)           | /      |
-| [CareFit-AI](https://github.com/hypershot116/CareFit-AI)                        | [Repository](https://github.com/hypershot116/CareFit-AI)           | AI Fitness Coach & Trainer Application                                      | /      |
-| [FinSight](https://github.com/hypershot116/FinSight)                            | [Repository](https://github.com/hypershot116/FinSight)             | Personal Finance Dashboard with Zero-Latency Logging & AI Insights          | /      |
-| ProtReason (B.Sc. Thesis)                                                       | (Not Published)                                                    | Protein Function Prediction with Multimodal LLMs (ESM2 & LoRA)              |        |
-| Credit Card Fraud Detection                                                     | (CV Project)                                                       | Fraud Detection & SHAP Interpretability Pipeline (98% Acc, 92% F1)          |        |
+| Repository                                                                      | Link                                                               | Description                                                        |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| [FinSight 2.0](https://github.com/hypershot116/FinSight-2.0)                    | [Website](https://fin-sight-2-0-two.vercel.app/)                   | Agentic Hybrid RAG & Personal Wealth Platform                      |
+| [eTrak](https://github.com/hypershot116/eTrak)                                  | [Website](https://etrak.pages.dev/)                                | Offline-First Expense Tracker PWA & Android App                    |
+| [AI Skin Disease Advisor](https://github.com/hypershot116/skin-disease-advisor) | [Repository](https://github.com/hypershot116/skin-disease-advisor) | Real-Time Skin Disease Classifier & LLM Advisor (EfficientNet-B0)  |
+| [CareFit-AI](https://github.com/hypershot116/CareFit-AI)                        | [Repository](https://github.com/hypershot116/CareFit-AI)           | AI Fitness Coach & Trainer Application                             |
+| [FinSight](https://github.com/hypershot116/FinSight)                            | [Website](https://finsight-pink-zeta.vercel.app)                   | Personal Finance Dashboard with Zero-Latency Logging & AI Insights |
+| ProtReason (B.Sc. Thesis)                                                       | (Not Published)                                                    | Protein Function Prediction with Multimodal LLMs (ESM2 & LoRA)     |
+| Credit Card Fraud Detection                                                     |                                                                    | Fraud Detection & SHAP Interpretability Pipeline (98% Acc, 92% F1) |
 
 ## 👔 Experience
 | Position                       | Company               | Field                                  | Work Period       |
