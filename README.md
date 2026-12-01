@@ -1,169 +1,90 @@
-<div align="center">
+<!-- Replace the src below once you upload your own banner to your hypershot116 repo -->
+![Banner](https://raw.githubusercontent.com/hypershot116/hypershot116/main/assets/banner.png)
 
-# Shaikh Faiyaz Shahriyer
-### Applied AI Engineer & Full-Stack Developer • Technical Support Engineer
+# Hi, I'm Shaikh Faiyaz Shahriyer 👋
 
-> **Hey there! I'm Faiyaz (`@hypershot116`)**
+**AI Engineer & Full-Stack Developer** building production LLM/RAG applications, computer vision pipelines, and scalable web software.
 
-**「 Computer Science Graduate (Distinction) building Agentic Hybrid RAG systems, Multimodal LLM pipelines, and resilient Full-Stack platforms 」**
-
-[![FinSight 2.0 Live](https://img.shields.io/badge/Live_System-FinSight_2.0-00d4ff?style=for-the-badge&logo=vercel&logoColor=090d16)](https://fin-sight-2-0-two.vercel.app)
-[![eTrak Live](https://img.shields.io/badge/Live_App-eTrak_v2.0.5-0ea5e9?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://etrak.pages.dev)
-[![Profile Repo](https://img.shields.io/badge/Profile-hypershot116-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hypershot116)
-[![Open to Collaboration](https://img.shields.io/badge/Status-Open_to_Research_%26_Collab-10b981?style=for-the-badge)](mailto:faiyazshahriyer@gmail.com)
-
-<br />
-
-**[System Portals](#-system-portals) &nbsp;|&nbsp; [Technologies](#-technologies) &nbsp;|&nbsp; [Featured Projects](#-featured-projects) &nbsp;|&nbsp; [AI & Systems Domains](#-ai--systems-domains) &nbsp;|&nbsp; [Vital Statistics](#-vital-statistics) &nbsp;|&nbsp; [Collaboration & Contact](#-collaboration)**
-
-</div>
+- 🔭 **Currently building:** [FinSight 2.0](https://fin-sight-2-0-two.vercel.app/) — an AI-powered personal finance platform with Hybrid RAG, multi-LLM routing, and SQL security guardrails
+- 🧠 **Focus areas:** Applied LLMs & RAG Systems, Computer Vision (PyTorch), Backend APIs (FastAPI / Node.js), and Full-Stack Web/Mobile Development
+- 🎓 **Education:** B.Sc. in Computer Science (Distinction, CGPA 3.53) — BRAC University
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE) · [Portfolio](https://hypershot116.github.io) · `your.email@example.com`
 
 ---
 
-## ⚡ System Portals
+## 🤖 AI & Machine Learning Projects
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🧠 Hybrid RAG Core</h3>
-      <p><strong>FinSight 2.0</strong></p>
-      <p>3-way LLM intent router combining guarded PostgreSQL Text-to-SQL and 768-dim <code>pgvector</code> semantic search with glass-box execution traces.</p>
-      <a href="https://fin-sight-2-0-two.vercel.app"><strong>Launch Live App →</strong></a>
-    </td>
-    <td align="center" width="33%">
-      <h3>🧬 Multimodal Thesis</h3>
-      <p><strong>ProtReason</strong></p>
-      <p>Undergraduate CS thesis at BRAC University implementing structured reasoning for protein function prediction via multimodal LLMs.</p>
-      <a href="#-featured-projects"><strong>Inspect Architecture →</strong></a>
-    </td>
-    <td align="center" width="33%">
-      <h3>👁️ Vision & Risk Lab</h3>
-      <p><strong>CV & Tabular ML</strong></p>
-      <p>EfficientNet-B0 dermatology advisor (83% val acc across 27K images), road OCR/helmet compliance detection, and XGBoost + SHAP fraud scoring.</p>
-      <a href="#-featured-projects"><strong>Explore Models →</strong></a>
-    </td>
-  </tr>
-</table>
+| Project | Links | Overview & Technical Highlights |
+| :--- | :--- | :--- |
+| **FinSight 2.0** | [Repo](https://github.com/hypershot116/FinSight-2.0) · [Live App](https://fin-sight-2-0-two.vercel.app/) | Full-stack wealth & expense tracker featuring a **Hybrid RAG** financial analyst, multi-provider LLM routing (Groq, Gemini, OpenAI, Anthropic), SQL table allowlists/timeouts, and prompt-injection isolation. Built with **FastAPI, React, Neon PostgreSQL**, deployed on Vercel & Render. |
+| **ProtReason** *(Thesis)* | [GitHub](https://github.com/hypershot116) | Structured reasoning pipeline for **protein function prediction** leveraging Multimodal LLMs to combine sequence representations with biological context. |
+| **AI Skin Disease Advisor** | [GitHub](https://github.com/hypershot116) | End-to-end diagnostic classifier and LLM advisor trained with **PyTorch & EfficientNet-B0** (83% validation accuracy across 27,153 images and 10 classes), served via **FastAPI** and **Gradio**. |
+| **Traffic Violation & ANPR Detector** | [GitHub](https://github.com/hypershot116) *(In Progress)* | Autonomous road-video analysis pipeline in **Python** performing OCR license plate extraction and spatial association for motorcycle helmet compliance detection. |
+| **Credit Card Fraud Detection** | [GitHub](https://github.com/hypershot116) | Imbalanced classification and model explainability pipeline using **Python, XGBoost, and SHAP**, achieving **98% accuracy** and a **0.92 F1-score**. |
 
 ---
 
-## 🖥️ System Core Overview
+## 💻 Full-Stack & Mobile Engineering
 
-```text
-┌─────────────────────────────────────────────────────────────────────────────────────┐
-│  ROLE       :: Technical Support Engineer @ Metafour Asia Ltd (Dhaka, Bangladesh)   │
-│  STACK OPS  :: NetCourier • iTrak • Nagios Monitoring • SFTP/API • XSL/ZPL          │
-│  EDUCATION  :: B.Sc. in Computer Science, BRAC University (CGPA 3.53 — Distinction)  │
-│  HONORS     :: Vice Chancellor's List & Dean's List • Preparing 2027 CS Master's    │
-└─────────────────────────────────────────────────────────────────────────────────────┘
-```
+| Project | Links | Overview & Technical Highlights |
+| :--- | :--- | :--- |
+| **eTrak** | [Repo](https://github.com/hypershot116/eTrak) · [Live App](https://etrak.pages.dev/) | Offline-first personal expense tracker for Web and Android (`v2.0.5`) backed by local **SQLite** storage for zero-latency querying without network dependency. |
+| **ShipTrack** | [GitHub](https://github.com/hypershot116) | Containerized real-time parcel tracking prototype built with **Nginx, Node.js/Express, WebSockets, PostgreSQL, and Docker**. |
+| **CareFit-AI** | [GitHub](https://github.com/hypershot116) | Cross-platform AI fitness companion mobile app built with **Flutter, Dart, and RESTful APIs**. |
 
 ---
 
-## 🛠 Technologies
+## 🛠 Tech Stack
 
-**AI, Machine Learning & Retrieval**
-
+**AI, Machine Learning & Data**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost_%2B_SHAP-1E293B?style=for-the-badge)
-![pgvector](https://img.shields.io/badge/pgvector_RAG-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq_LLM-F55036?style=for-the-badge)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white)
 
-**Backend, Databases & Systems**
-
+**Backend, Databases & Cloud**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**Frontend & Cross-Platform**
-
-![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+**Frontend & Mobile**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter_%26_Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-**Cloud, Infrastructure & QA Automation**
-
-![Linux](https://img.shields.io/badge/Ubuntu_%26_CentOS-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_EC2_%26_S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git_%26_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright_%26_Selenium-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ---
 
-## 🧪 Featured Projects
+## 📌 Background
 
-| Project | Architecture & Stack | Key Engineering Highlights |
-| :--- | :--- | :--- |
-| **[FinSight 2.0](https://github.com/hypershot116/FinSight-2.0)**<br>*([Live App](https://fin-sight-2-0-two.vercel.app) • [Swagger API](https://finsight-2-0-api.onrender.com/docs))* | `React 19` • `TypeScript` • `FastAPI` • `PostgreSQL (pgvector)` • `Groq` • `Gemini` | Agentic Hybrid RAG routing across guarded Text-to-SQL and 768-dim `pgvector` cosine retrieval, EMI amortization, FDR projections, and hardened multi-tenant security. |
-| **ProtReason**<br>*(Undergraduate Thesis)* | `Multimodal LLMs` • `Structured Reasoning` • `Bioinformatics` | Designed a structured reasoning pipeline for protein function prediction using multimodal large language models at BRAC University. |
-| **Skin Disease Detection & LLM Advisor** | `PyTorch` • `EfficientNet-B0` • `FastAPI` • `Gradio` | Multi-class dermatological classifier achieving **83% validation accuracy** across **27,153 images (10 classes)** paired with an LLM guidance layer. |
-| **[eTrak v2.0.5](https://github.com/hypershot116/eTrak)**<br>*([Live Web](https://etrak.pages.dev))* | `SQLite` • `React Native Web` • `Expo` • `Android` | Offline-first cross-platform expense tracker engineered for deterministic local SQLite persistence and standalone Android APK builds. |
-| **Autonomous Traffic Violation & Plate OCR** | `Python` • `Computer Vision` • `OCR` | Video analytics pipeline detecting motorcycle helmet compliance and extracting vehicle license plate text from road footage. |
-| **ShipTrack** | `Node.js` • `Express` • `WebSockets` • `PostgreSQL` • `Nginx` • `Docker` | Containerized full-stack parcel tracking prototype featuring real-time WebSocket state streaming and Nginx reverse-proxy routing. |
-| **Credit Card Fraud Detection** | `Python` • `XGBoost` • `Scikit-learn` • `SHAP` | Imbalanced fraud classification pipeline achieving **98% accuracy** and a **92% F1-score** with SHAP feature-attribution explainability. |
+- **Technical Support Engineer — Metafour Asia Ltd** *(Sep 2026 – Present)*  
+  Production Linux operations, SFTP/API integrations, Nagios infrastructure monitoring, bug reproduction, and cross-team debugging with QA and core developers on enterprise logistics platforms.
+- **Senior Business Analyst — Servopro IT Ltd** *(Jul 2026 – Sep 2026)*  
+  Translated operational workflows into technical specifications, modeled domain data flows, and led UAT cycles.
+- **B.Sc. in Computer Science — BRAC University** *(2021 – 2026)*  
+  Graduated with **Distinction (CGPA 3.53)**; Vice Chancellor’s List & Dean’s List honoree.
 
 ---
 
-## 🧠 AI & Systems Domains
+## ⚡ Beyond the Terminal
 
-| Domain | Focus |
-| :--- | :--- |
-| **Agentic Hybrid RAG & Text-to-SQL** | Multi-path query routing (`SQL_ONLY` / `VECTOR_ONLY` / `HYBRID`), table-allowlisted SQL generation, error-repair rollbacks, and `pgvector` semantic retrieval. |
-| **Multimodal LLM Reasoning** | Structured chain-of-thought reasoning over biological sequences and scientific modalities (`ProtReason`). |
-| **Computer Vision & Applied ML** | Transfer learning (`EfficientNet-B0`), automated OCR & helmet compliance detection, and explainable tabular risk modeling (`XGBoost` + `SHAP`). |
-| **Production Backend & Linux Ops** | Multi-tenant FastAPI security, JWT/RBAC, Dockerized services, Nginx routing, and enterprise `Nagios` infrastructure monitoring. |
+- 🎯 **Competitive FPS Gaming:** Former competitive tournament player across tactical shooters (Valorant, Apex Legends) with a focus on system latency and frame-pacing optimization.
+- 🏍️ **Motorcycle Touring & Trekking:** Long-distance highway rides on a TVS Apache RTR 160 4V and mountain trekking.
+- ⚽ **Sports:** Represented BRAC University in inter-college football and cricket tournaments.
 
 ---
 
-## 📊 Vital Statistics
+## 🌐 Connect
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hypershot116&theme=tokyonight&hide_border=true&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="GitHub Streak" />
-
-<br />
-
-![Profile Views](https://komarev.com/ghpvc/?username=hypershot116&color=00d4ff&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-## 🤝 Collaboration
-
-I'm open to collaborating on:
-- **Graduate Research & Applied AI:** Agentic RAG architectures, multimodal LLM reasoning, and scientific/bioinformatics ML (targeting 2027 CS Master's research).
-- **Computer Vision Pipelines:** Real-time object detection, OCR, and video analytics systems.
-- **Full-Stack & Cloud Systems:** FastAPI, React/TypeScript, PostgreSQL (`pgvector`), and containerized microservices.
-
-## 📫 Contact
-
-[![Email](https://img.shields.io/badge/Email-faiyazshahriyer%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faiyazshahriyer@gmail.com)
-[![Portfolio / FinSight](https://img.shields.io/badge/Flagship_App-FinSight_2.0-00d4ff?style=for-the-badge&logo=vercel&logoColor=090d16)](https://fin-sight-2-0-two.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-%40hypershot116-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hypershot116)
-
----
-
-<div align="center">
-
-**⚡ Building agentic AI systems, applied ML pipelines, and resilient full-stack platforms**
-
-*Star ⭐ any repository if you find the architecture useful!*
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hypershot116)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hypershot116.github.io)
