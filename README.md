@@ -27,7 +27,7 @@ I'm Faiyaz, an AI Engineer & Full-Stack Developer with a B.Sc. in Computer Scien
 
 ## 🎯 Interests
 - Applied AI & LLM Engineering (Agentic RAG, Multimodal Reasoning, Computer Vision)
-- Competitive FPS Gaming & System Latency / Frame-Pacing Optimization
+- Gaming
 - Motorcycle Touring, Mountain Trekking & University Athletics (Cricket & Football)
 
 <!--
