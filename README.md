@@ -1,7 +1,7 @@
 <div align="center">
 
 # Shaikh Faiyaz Shahriyer
-### Applied AI & Full-Stack Developer • Technical Support Engineer
+### Applied AI Engineer & Full-Stack Developer • Technical Support Engineer
 
 > **Hey there! I'm Faiyaz (`@hypershot116`)**
 
